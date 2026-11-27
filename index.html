@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K-DEZ — профессиональные дезинфицирующие средства (демо)</title>
+<meta name="description" content="Демо-сайт каталога производителя дезинфекционной химии. Концентраты, готовые растворы, антисептики, контрактное производство.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Демо-версия сайта. Данные и контакты — заглушки</span>
+  <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+</div></div>
+<header class="header"><div class="wrap">
+  <a class="logo" href="#/"><span class="logo-mark">K</span><span>DEZ<small>ГК «Континент»</small></span></a>
+  <button class="burger" aria-label="Меню" onclick="document.body.classList.toggle('menu-open')">☰</button>
+  <nav class="nav">
+    <a href="#/catalog">Каталог</a>
+    <a href="#/stm">СТМ</a>
+    <a href="#/buy">Купить</a>
+    <a href="#/about">О компании</a>
+    <a href="#/contacts">Контакты</a>
+  </nav>
+  <form class="search" onsubmit="return App.search(event)">
+    <input id="q" type="search" placeholder="Поиск по каталогу" aria-label="Поиск">
+  </form>
+</div></header>
+<main id="app"></main>
+<footer class="footer"><div class="wrap">
+  <div><b>K-DEZ</b><p>Профессиональная дезинфицирующая и бытовая химия. Более 30 лет на рынке.</p></div>
+  <div><b>Разделы</b><a href="#/catalog">Каталог</a><a href="#/stm">Контрактное производство</a><a href="#/faq">Вопросы и ответы</a><a href="#/contacts">Контакты</a></div>
+  <div><b>Контакты</b><p>+7 (495) 000-00-00<br>info@example.ru</p></div>
+</div><div class="wrap copy">© 2026 Демонстрационный макет. Не является публичной офертой.</div></footer>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
