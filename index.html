@@ -2,37 +2,51 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>K-DEZ — профессиональные дезинфицирующие средства (демо)</title>
-<meta name="description" content="Демо-сайт каталога производителя дезинфекционной химии. Концентраты, готовые растворы, антисептики, контрактное производство.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>K-DEZ — профессиональные дезинфицирующие средства</title>
+<meta name="description" content="Производитель дезинфицирующих средств и профессиональной химии. Концентраты, готовые растворы, антисептики, контрактное производство (СТМ).">
+<meta name="theme-color" content="#0a1220">
+<meta property="og:title" content="K-DEZ — профессиональные дезинфицирующие средства">
+<meta property="og:description" content="Каталог дезинфицирующих средств для медицины, детских учреждений, бассейнов, пищевой промышленности. Контрактное производство.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a1220'/%3E%3Cpath d='M11 8v16M11 16l9-8M11 16l9 8' stroke='%2345d1c6' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#app">К содержимому</a>
 <div class="topbar"><div class="wrap">
-  <span>Демо-версия сайта. Данные и контакты — заглушки</span>
+  <span>Профессиональная дезинфекция для бизнеса и государственных учреждений</span>
   <a href="tel:+74950000000">+7 (495) 000-00-00</a>
 </div></div>
-<header class="header"><div class="wrap">
-  <a class="logo" href="#/"><span class="logo-mark">K</span><span>DEZ<small>ГК «Континент»</small></span></a>
-  <button class="burger" aria-label="Меню" onclick="document.body.classList.toggle('menu-open')">☰</button>
-  <nav class="nav">
-    <a href="#/catalog">Каталог</a>
-    <a href="#/stm">СТМ</a>
-    <a href="#/buy">Купить</a>
-    <a href="#/about">О компании</a>
-    <a href="#/contacts">Контакты</a>
+<header class="header" id="hdr"><div class="wrap">
+  <a class="logo" href="#/" aria-label="K-DEZ — на главную"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M8 12l8-7M8 12l8 7"/></svg></span><span class="logo-t">DEZ<small>ГК «Континент»</small></span></a>
+  <button class="burger" aria-label="Меню" aria-expanded="false" onclick="App.menu()"><i></i><i></i></button>
+  <nav class="nav" aria-label="Основная навигация">
+    <div class="links">
+      <a href="#/catalog">Каталог</a>
+      <a href="#/stm">СТМ</a>
+      <a href="#/buy">Купить</a>
+      <a href="#/about">О компании</a>
+      <a href="#/contacts">Контакты</a>
+    </div>
+    <form class="search" onsubmit="return App.search(event)" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="q" type="search" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу">
+    </form>
+    <a class="btn sm" href="#/contacts">Связаться</a>
   </nav>
-  <form class="search" onsubmit="return App.search(event)">
-    <input id="q" type="search" placeholder="Поиск по каталогу" aria-label="Поиск">
-  </form>
 </div></header>
 <main id="app"></main>
-<footer class="footer"><div class="wrap">
-  <div><b>K-DEZ</b><p>Профессиональная дезинфицирующая и бытовая химия. Более 30 лет на рынке.</p></div>
-  <div><b>Разделы</b><a href="#/catalog">Каталог</a><a href="#/stm">Контрактное производство</a><a href="#/faq">Вопросы и ответы</a><a href="#/contacts">Контакты</a></div>
-  <div><b>Контакты</b><p>+7 (495) 000-00-00<br>info@example.ru</p></div>
-</div><div class="wrap copy">© 2026 Демонстрационный макет. Не является публичной офертой.</div></footer>
-<div id="toast" class="toast"></div>
+<footer class="footer"><div class="wrap fgrid">
+  <div class="fbrand"><div class="fword">K-DEZ</div><p>Профессиональная дезинфицирующая и бытовая химия. Более 30 лет на рынке.</p></div>
+  <div><b>Разделы</b><a href="#/catalog">Каталог</a><a href="#/stm">Контрактное производство</a><a href="#/about">О компании</a><a href="#/faq">Вопросы и ответы</a></div>
+  <div><b>Контакты</b><a href="tel:+74950000000">+7 (495) 000-00-00</a><a href="mailto:info@example.ru">info@example.ru</a><a href="#/buy">Где купить</a></div>
+</div><div class="wrap copy"><span>© 2026 K-DEZ. Демонстрационный макет, данные — заглушки.</span><span>Не является публичной офертой</span></div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
 </body>
 </html>
